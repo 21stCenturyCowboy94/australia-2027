@@ -1,0 +1,23 @@
+body {
+    background-color: blue;
+}
+
+.main-title {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image-one {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.opera-house {
+    max-width: 50%;
+    border-radius: 25px;
+}
